@@ -2,8 +2,7 @@ import { useCallback, useEffect, useMemo, useRef } from "react"
 import { useLocation, useNavigate } from "react-router"
 
 type SearchParamsSetterValue =
-  | URLSearchParams
-  | ((prevSearchParams: URLSearchParams) => URLSearchParams)
+  URLSearchParams | ((prevSearchParams: URLSearchParams) => URLSearchParams)
 
 type SetSearchParams = (newSearchParams: SearchParamsSetterValue) => void
 
