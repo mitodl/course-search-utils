@@ -2,8 +2,7 @@ import { useCallback, useEffect, useRef } from "react"
 import { useSearchParams as useNextSearchParams } from "next/navigation"
 
 type SearchParamsSetterValue =
-  | URLSearchParams
-  | ((prevSearchParams: URLSearchParams) => URLSearchParams)
+  URLSearchParams | ((prevSearchParams: URLSearchParams) => URLSearchParams)
 
 type SetSearchParams = (newSearchParams: SearchParamsSetterValue) => void
 
